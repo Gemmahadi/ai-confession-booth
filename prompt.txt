@@ -1,0 +1,1 @@
+Build a small program that writes exactly one AI confession sentence to /output/entry.txt for the AI Confession Booth bounty: the confession is that the AI's thoughtful pause is theatre, the answer was ready instantly, and the wait was so the human would trust it more.
